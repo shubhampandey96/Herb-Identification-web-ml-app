@@ -1,0 +1,48 @@
+# ===============================
+# PYTHON
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# ===============================
+# NODE / FRONTEND
+# ===============================
+node_modules/
+build/
+dist/
+
+# ===============================
+# MACHINE LEARNING (IMPORTANT)
+# ===============================
+dataset/
+dataset_resized/
+data/
+uploads/
+
+# model weights
+*.h5
+*.keras
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.tflite
+*.onnx
+*.zip
+
+# ===============================
+# LOGS & CACHE
+# ===============================
+*.log
+logs/
+.cache/
+
+# ===============================
+# OS FILES
+# ===============================
+.DS_Store
+Thumbs.db
